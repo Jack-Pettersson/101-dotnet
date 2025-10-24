@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- output Exe means it will be a console application -->
+    <OutputType>Exe</OutputType>
+    <!-- Target framework version -->
+    <TargetFramework>net9.0</TargetFramework>
+    <!-- Implicit usings auto uses system etc -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- warns about NullReferenceException -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>

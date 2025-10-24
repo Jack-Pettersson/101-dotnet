@@ -1,0 +1,4 @@
+# Ignore build output folders
+# Ignore build output folders in all subdirectories
+**/bin/
+**/obj/
